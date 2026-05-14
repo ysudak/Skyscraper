@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://b6menu00001"]
+
+[ext_resource type="Script" uid="uid://ce8w0aehp7mul" path="res://scripts/ui/main_menu.gd" id="1_menu"]
+[ext_resource type="PackedScene" uid="uid://b6skyback01" path="res://scenes/skyline_background.tscn" id="2_sky"]
+
+[node name="MainMenu" type="Control" unique_id=630872084]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_menu")
+
+[node name="SkylineBackground" parent="." unique_id=922790401 instance=ExtResource("2_sky")]
+
+[node name="BackgroundTower" type="Node2D" parent="." unique_id=1839881552]
+
+[node name="TitlePanel" type="PanelContainer" parent="." unique_id=87443324]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -380.0
+offset_top = 70.0
+offset_right = 380.0
+offset_bottom = 230.0
+
+[node name="Title" type="Label" parent="TitlePanel" unique_id=2069013507]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.95, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.1, 0.3, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 96
+text = "SKYSCRAPER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="." unique_id=1191899194]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -360.0
+offset_top = 270.0
+offset_right = 360.0
+offset_bottom = 320.0
+theme_override_colors/font_color = Color(1, 0.98, 0.85, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.1, 0.3, 0.85)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "Stack the city to the sky."
+horizontal_alignment = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=665143685]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -60.0
+offset_right = 240.0
+offset_bottom = 320.0
+
+[node name="VBox" type="VBoxContainer" parent="Center" unique_id=1234722556]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Play" type="Button" parent="Center/VBox" unique_id=433634681]
+custom_minimum_size = Vector2(420, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Play"
+
+[node name="Cosmetics" type="Button" parent="Center/VBox" unique_id=2089280850]
+custom_minimum_size = Vector2(420, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Cosmetics"
+
+[node name="Leaderboard" type="Button" parent="Center/VBox" unique_id=1712365303]
+custom_minimum_size = Vector2(420, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Leaderboard"
+
+[node name="Settings" type="Button" parent="Center/VBox" unique_id=1803753764]
+custom_minimum_size = Vector2(420, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Settings"
+
+[node name="Quit" type="Button" parent="Center/VBox" unique_id=326585207]
+custom_minimum_size = Vector2(420, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Quit"
+
+[node name="SettingsPanel" type="Control" parent="." unique_id=2024338330]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Dim" type="ColorRect" parent="SettingsPanel" unique_id=213458147]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.6)
+
+[node name="Panel" type="PanelContainer" parent="SettingsPanel" unique_id=1716847243]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -200.0
+offset_right = 320.0
+offset_bottom = 200.0
+
+[node name="VBox" type="VBoxContainer" parent="SettingsPanel/Panel" unique_id=468814365]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Title" type="Label" parent="SettingsPanel/Panel/VBox" unique_id=755214593]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 42
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="Music" type="HBoxContainer" parent="SettingsPanel/Panel/VBox" unique_id=1011117338]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/Panel/VBox/Music" unique_id=1849486178]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Music"
+
+[node name="Slider" type="HSlider" parent="SettingsPanel/Panel/VBox/Music" unique_id=1339159409]
+custom_minimum_size = Vector2(380, 40)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+
+[node name="SFX" type="HBoxContainer" parent="SettingsPanel/Panel/VBox" unique_id=1279121910]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/Panel/VBox/SFX" unique_id=940387202]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "SFX"
+
+[node name="Slider" type="HSlider" parent="SettingsPanel/Panel/VBox/SFX" unique_id=1577526497]
+custom_minimum_size = Vector2(380, 40)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+
+[node name="Close" type="Button" parent="SettingsPanel/Panel/VBox" unique_id=148769166]
+custom_minimum_size = Vector2(220, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Close"
+
+[node name="Fade" type="ColorRect" parent="." unique_id=210405193]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

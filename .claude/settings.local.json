@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/Users/burbudoll/Downloads/Godot.app/Contents/MacOS/Godot\" --version)"
+    ]
+  }
+}
